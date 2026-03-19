@@ -1,0 +1,6 @@
+com\nttdata\screens\ProductsScreen.class
+com\nttdata\screens\AppiumDriverManager.class
+com\nttdata\screens\CartScreen.class
+com\nttdata\stepsdefinitions\CarritoStepDefinitions.class
+com\nttdata\screens\ProductDetailScreen.class
+com\nttdata\runners\CucumberTestSuite.class
